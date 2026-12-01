@@ -1,0 +1,23 @@
+body {
+    margin: 0px;
+    text-align: center;
+    width: 100%;
+    height: 1250px;
+    background-image: linear-gradient(135deg, red, #4a455e, #2f2c39, #131217);
+}
+
+h1 {
+    font-size: 100;
+}
+
+#input1 {
+    background-color: #575267;
+}
+
+#dropdown {
+    background-color: #575267;
+}
+
+#input2 {
+    background-color: #575267;
+}
