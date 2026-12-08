@@ -3,7 +3,8 @@ body {
     text-align: center;
     width: 100%;
     height: 1250px;
-    background-image: linear-gradient(135deg, red, #4a455e, #2f2c39, #131217);
+    background-image: linear-gradient(135deg, #4a455e, #2f2c39, #131217);
+    color: #f0f8ff;
 }
 
 h1 {
@@ -12,12 +13,15 @@ h1 {
 
 #input1 {
     background-color: #575267;
+    color: #f0f8ff;
 }
 
 #dropdown {
     background-color: #575267;
+    color: #f0f8ff;
 }
 
 #input2 {
     background-color: #575267;
+    color: #f0f8ff;
 }
