@@ -1,0 +1,19 @@
+body {
+    text-align: center;
+}
+
+#quantity {
+    font-size: 70px;
+}
+
+#Fruits {
+    font-size: 70px;
+}
+
+#add {
+    font-size: 70px;
+}
+
+.result {
+    font-size: 70px;
+}
